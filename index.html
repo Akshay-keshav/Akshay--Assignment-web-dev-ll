@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<style>
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+body{
+  background-color: rgb(12, 203, 217);
+}
+#eventForm{
+display: flex;
+flex-direction: column;
+border: 2px solid black;
+width: 300px;
+padding: 20px;
+gap: 5px;
+height: 400px;
+justify-content:space-between;
+background-color:white;
+}
+#rightBox{
+border: 2px solid black;
+width: 500px;
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+padding: 20px;
+height: 400px;  
+background-color:white;
+}
+#eventDashboard{
+display: flex;
+justify-content: center;
+margin-top: 20px;
+gap: 20px;
+
+}
+.eachList{
+border: 2px solid black;
+height: 100px;
+width: 200px;
+position: relative;
+}
+.delBtn{
+position: absolute;
+right: 5px;
+top: 0px;
+}
+button{
+  margin-top:15px ;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+  <b style="display: flex; justify-content: center; color: white; margin: 20px; padding: 5px; font-size:x-large;">SMART EVENT DASHBOARD</b>
+
+<div id="eventDashboard">
+  <div id="leftBox">
+    <form id="eventForm" onsubmit="eventSubmitHandler(event)">
+      <b style="color: blue;">Add New Event </b>
+      <label>Title</label>
+      <input type="text" name="title"/>
+      <label>Date</label>
+      <input type="date" name="date"/>
+      <label>Categories</label>
+      <select name="categories">
+        <option>social</option>
+        <option>Meetup</option>
+        <option>Hackathon</option>
+        <option>Seminar</option>
+        <option>Webinar</option>
+      </select>
+      <label >Description</label>
+      <textarea name="description"></textarea>
+      <button type="submit" style="background-color: rgb(78, 38, 236); color: white;">Add Event</button>
+    </form>
+  </div>
+  <div id="rightBox">
+    <div class="event container">
+      <b style="color: blue;">My Events</b>
+    
+      <div id="event list" class="event list">
+        
+        <button style="background-color: blue; color: white;">Clear All Events</button>
+        <button style=" background-color: blue; color: white;">Add Sample Events</button>
+        <p class="placeholder" >No events added yet</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
